@@ -1,7 +1,7 @@
 # game 내의 객체들의 생성 소멸
 # world[0]에는 0번째 레이어 객체들
 # world[1]에는 1번째 레이어 객체들
-world = [[], []]
+world = [[], [], []]
 
 def add_object(o, death = 0):
     global world
